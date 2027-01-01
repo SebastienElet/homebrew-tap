@@ -1,8 +1,8 @@
 class HerdrCockpit < Formula
   desc "Tickets, reviews and Herdr Core agent supervision for Herdr App"
   homepage "https://github.com/SebastienElet/herdr-cockpit"
-  url "https://github.com/SebastienElet/herdr-cockpit/releases/download/v0.2.0/herdr-cockpit-macos-arm64.zip"
-  sha256 "229891e87589683d59c40ccb8f7c446a3bf1efb071119ac3847a1800db413464"
+  url "https://github.com/SebastienElet/herdr-cockpit/releases/download/v0.3.0/herdr-cockpit-macos-arm64.zip"
+  sha256 "d7f72b0e6223a6533a45ff70af843dc641fbd856aadf22e963ab7dd035a29127"
   license "BSD-2-Clause"
 
   depends_on arch: :arm64
